@@ -1,0 +1,10 @@
+/target
+__pycache__/
+*.py[cod]
+*.log
+*.pyc
+*.pyo
+.env
+venv/
+.env/
+p0nyirc_debug.log
